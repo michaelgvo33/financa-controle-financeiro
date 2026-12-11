@@ -1,6 +1,10 @@
-# Finança — Controle financeiro pessoal
+# Finança | Controle financeiro pessoal
 
-Aplicação demonstrativa de controle financeiro pessoal, desenvolvida exclusivamente com **HTML5, CSS3, Bootstrap 5.3.3 e JavaScript puro**. Não utiliza React, TypeScript, frameworks adicionais ou servidor próprio.
+Aplicação de controle financeiro pessoal feita com **HTML, CSS, Bootstrap 5 e JavaScript puro**, sem frameworks nem servidor. Registra receitas e despesas, mostra o saldo do mês e organiza os gastos por categoria.
+
+**[Acessar o site](https://michaelgvo33.github.io/financa-controle-financeiro/)**
+
+![Prévia do Finança no computador e no celular](img/preview.webp)
 
 ## Funcionalidades
 
@@ -22,21 +26,23 @@ Aplicação demonstrativa de controle financeiro pessoal, desenvolvida exclusiva
 
 ## Como executar
 
-1. Extraia a pasta do projeto.
-2. Abra `index.html` diretamente no navegador ou use a extensão Live Server no VS Code.
-3. Para usar os recursos externos do Bootstrap, mantenha conexão com a internet (CSS, JavaScript e Bootstrap Icons são carregados por CDN).
+```bash
+git clone https://github.com/michaelgvo33/financa-controle-financeiro.git
+```
 
-Não é necessário instalar dependências ou executar um servidor Node.
+Depois, abra o `index.html` no navegador ou use a extensão Live Server do VS Code. Não é preciso instalar nada. O Bootstrap e os ícones são carregados por CDN, então é necessário estar conectado à internet.
 
 ## Estrutura
 
 ```text
-financa/
+financa-controle-financeiro/
 ├── index.html
 ├── css/
 │   └── style.css
 ├── js/
 │   └── script.js
+├── img/
+│   └── preview.webp
 └── README.md
 ```
 
@@ -55,13 +61,6 @@ A aplicação não se conecta a bancos, não realiza pagamentos e não constitui
 - JavaScript ES6+
 - Web Storage API (`localStorage`)
 
-## Publicar no GitHub Pages
+---
 
-1. Crie um repositório público no GitHub.
-2. Envie os arquivos desta pasta para a raiz do repositório.
-3. Abra **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/ (root)`.
-6. Salve e aguarde a publicação.
-
-Como o projeto é estático, não há etapa de build: `index.html` fica na raiz do repositório.
+Desenvolvido por **Michael Gouveia** · [LinkedIn](https://www.linkedin.com/in/michael-gouveiia/) · [Portfólio](https://michaelgvo33.github.io)

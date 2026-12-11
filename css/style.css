@@ -188,6 +188,7 @@ body[data-theme="dark"] .user-avatar, body[data-theme="dark"] .summary-icon, bod
 body[data-theme="dark"] .balance-card { background: #0d1d1a; }
 body[data-theme="dark"] .category-name, body[data-theme="dark"] .category-value, body[data-theme="dark"] .transaction-table tbody td:first-child { color: var(--ink); }
 body[data-theme="dark"] .category-track, body[data-theme="dark"] .type-switch, body[data-theme="dark"] .input-group-text { background: #293f38; }
+body[data-theme="dark"] .transaction-table { --bs-table-bg: transparent; --bs-table-color: var(--ink); }
 body[data-theme="dark"] .transaction-table tbody td { border-bottom-color: #2b403a; color: #a9bbb3; }
 body[data-theme="dark"] .transaction-table thead th, body[data-theme="dark"] .table-footer { border-color: #2b403a; }
 body[data-theme="dark"] .transaction-modal, body[data-theme="dark"] .dropdown-menu { background: var(--surface); color: var(--ink); }
